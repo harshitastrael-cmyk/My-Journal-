@@ -1,0 +1,6 @@
+{
+  "name": "MyJournal - Better Thoughts. Brighter Days.",
+  "description": "A calm, private daily life journal stored directly on your desktop and phone local storage with mood analytics, reflection prompts, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

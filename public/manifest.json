@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "MyJournal - Better Thoughts. Brighter Days.",
+  "short_name": "MyJournal",
+  "description": "A calm, private daily life journal stored directly on your desktop and phone local storage.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1c1917",
+  "theme_color": "#1c1917",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
